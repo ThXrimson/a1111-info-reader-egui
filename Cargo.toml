@@ -1,0 +1,23 @@
+[package]
+name = "a1111-info-reader-egui"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+egui_extras = { version = "0.33.2", features = ["all_loaders"] }
+eframe = "0.33.2"
+egui = "0.33.2"
+png = "0.18.0"
+rexif = "0.7.5"
+image = { version = "0.25.9", features = ["png"] }
+json-escape = "0.3.1"
+
+[build-dependencies]
+winresource = "0.1.27"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+debug = false
+strip = true
